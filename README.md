@@ -8,14 +8,6 @@
 </div>
 
 ---
-## 📈 My GitHub stats
-
-<div class="badges-githubstats">
-  <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=snatbrr&theme=aura&show_icons=true&hide_border=true&count_private=true" alt="snatbrr's Stats" height="165">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=snatbrr&theme=aura&hide_border=true" alt="snatbrr's Streak" height="165">
-  </p>
-</div>
 
 <div align="center">
   <a href="#"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=snatbrr&hide_title=true&hide_border=true&layout=compact&theme=chartreuse-dark&bg_color=00000000"/></a>
