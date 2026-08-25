@@ -8,13 +8,6 @@
 </div>
 
 ---
-
-<div align="center">
-  <a href="#"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=snatbrr&hide_title=true&hide_border=true&layout=compact&theme=chartreuse-dark&bg_color=00000000"/></a>
-</div>
-
-
----
 <div align="center">
 
 [![Discord Presence](https://lanyard.cnrad.dev/api/811071091887702106)](https://discord.com/users/811071091887702106)
