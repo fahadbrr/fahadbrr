@@ -1,14 +1,14 @@
-# Fahad
+<div align="center">
+<br />
+<img src="(https://imgs.search.brave.com/6P3n8BVg2HeVYRy5djbtIJu8sqap4UNuQK2Rc57c7TA/rs:fit:350:306:1/g:ce/aHR0cDovL3d3dy5k/cm9kZC5jb20vaW1h/Z2VzOC9mdW5ueS1n/aWYvZnVubnktZ2lm/Mi5naWY.gif)"/>
+<h1>Hey, I'm Fahad 👋</h1></div>
 
-**CSE student at OSU** · Java & TypeScript
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/8338a39a-aa2b-4a94-8ff7-8c0d46815f52" alt="HP" style="width: 100%;" />
+</div>
 
-I build Minecraft server plugins in Java and web apps with TypeScript, React, and Next.js.
+---
+<div align="center">
 
-### Minecraft plugins
-
-| Project | What it does |
-| :--- | :--- |
-| [**Warps**](https://github.com/fahadbrr/Warps) | Lets players teleport to named locations and gives server staff control over who can create and remove them. |
-| [**StaffChat**](https://github.com/fahadbrr/StaffChat) | Gives staff a private chat command for coordinating in-game. |
-
-[Discord](https://discord.com/users/811071091887702106)
+[![Discord Presence](https://lanyard.cnrad.dev/api/811071091887702106)](https://discord.com/users/811071091887702106)
+</div>
